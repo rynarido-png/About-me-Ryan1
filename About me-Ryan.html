@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+
+    <style>
+        body {
+            background-color: #87CEFA;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 700px;
+            background: #F5FFFA;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .profile-img {
+            display: block;
+            margin: 0 auto;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #555;
+        }
+
+        ul {
+            font-size: 17px;
+            line-height: 1.6;
+            padding-left: 20px; 
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        
+        .videos-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+        }
+
+        .video-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .video-gallery video {
+            width: 100%; 
+            max-width: 200px; 
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        
+        @media (min-width: 600px) {
+            .video-gallery video {
+                width: calc(33.33% - 10px); 
+            }
+        }
+       
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>About Me</h1>
+
+    <img src="me.jpg" class="profile-img" alt="My Picture">
+
+    <p>
+        My name is Ryan James O. Narido, and I'm 18 years old.
+        I currently live in Nabua,
+        I came from the neighboring province of Camarines Norte.
+        Something interesting about me is my passion for drum corps activities—
+        I'm into color guard, drumming, and front ensemble.
+        People often say I'm naturally talented when it comes to music,
+        even though I can't actually read music notes.
+    </p>
+
+    <h3>Fun Facts About Me</h3>
+    <ul>
+        <li>My favorite color is blue, even though you'll usually catch me wearing black.</li>
+        <li>I’m a TWICE fan, and my bias is Jihyo.</li>
+        <li>I play a lot of video games..</li>
+        <li>I’m a really loud and energetic person, especially when I’m with people who match my vibe.</li>
+        <li>My favorite food is chicken pesto pasta.</li>
+    </ul>
+
+    <div class="videos-section">
+        <h3>Video Gallery</h3>
+        <p>
+            Here are vids of me or just take a look of what is like to be a part of "Ryan's Life".
+        </p>
+
+        <div class="video-gallery">
+            <video controls preload="metadata">
+                <source src="video1.mp4" type="video/mp4">
+                
+            </video>
+            <video controls preload="metadata">
+                <source src="video3.mp4" type="video/mp4">
+                
+            </video>
+            <video controls preload="metadata">
+                <source src="video5.mp4" type="video/mp4">
+                
+            </video>
+            <video controls preload="metadata">
+                <source src="video6.mp4" type="video/mp4">
+                
+            </video>
+            <video controls preload="metadata">
+                <source src="video2.mp4" type="video/mp4">
+                
+            </video>
+            <video controls preload="metadata">
+                <source src="video4.mp4" type="video/mp4"> 
+                
+            </video>
+        </div>
+    </div>
+    </div>
+
+</body>
+</html>
